@@ -40,3 +40,7 @@ input,textarea,select{border:1px solid #efdce4!important;border-radius:14px!impo
 .dialog-head{color:#5d2e4a}
 @media(min-width:700px){.app-shell{box-shadow:0 0 55px rgba(130,73,103,.08);border-left:1px solid #f5e5ea;border-right:1px solid #f5e5ea}.bottom-nav{box-shadow:0 -7px 24px rgba(127,63,92,.08)}}
 @media(max-width:360px){.welcome-art{width:105px;height:110px;flex-basis:105px}.hero-illustration{right:0;transform:scale(.86);transform-origin:center right}.hero-copy{max-width:72%}.welcome-row h1{font-size:26px}}
+
+.drawer-profile{display:flex;align-items:center;gap:11px;margin:17px 2px 5px;padding:13px;border:1px solid #f1d9e3;border-radius:18px;background:linear-gradient(110deg,#ffeaf1,#f7eff8);color:#62304c}
+.drawer-avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#fff7fa;color:#d34e83;font-size:22px;border:1px solid #f2d1de}
+.drawer-profile b,.drawer-profile small{display:block}.drawer-profile b{font:800 11px 'Nunito Sans'}.drawer-profile small{font:10px 'Nunito Sans';color:#9a7b8d;margin-top:3px}.drawer-profile>span{margin-left:auto;color:#bd7894;font-size:20px}
