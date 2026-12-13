@@ -7,7 +7,7 @@ const t=k=>(copy[lang]&&copy[lang][k])||copy.en[k]||k;
 function date(s){return new Date(s+'T12:00:00').toLocaleDateString(lang==='hi'?'hi-IN':'en-IN',{day:'numeric',month:'short',year:'numeric'})}
 function go(tab){$$('.page').forEach(p=>p.classList.toggle('active',p.id===tab+'Page'));$$('.nav-item').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));window.scrollTo({top:0,behavior:'smooth'})}
 $$('[data-tab]').forEach(b=>b.onclick=()=>go(b.dataset.tab));$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
-function langUI(){document.documentElement.lang=lang;$('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));let b=$('#langBtn');if(b)b.textContent=lang==='en'?'हिंदी':'English'}
+function langUI(){document.documentElement.lang=lang;$$('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));let b=$('#langBtn');if(b)b.textContent=lang==='en'?'हिंदी':'English'}
 function toggleLang(){lang=lang==='en'?'hi':'en';db.set('lang',lang);langUI()}const langBtn=$('#langBtn');if(langBtn)langBtn.onclick=toggleLang;
 function theme(){document.body.classList.toggle('dark');localStorage.setItem('hf_dark',document.body.classList.contains('dark')?'1':'0')}
 const themeBtn=$('#themeBtn');if(themeBtn)themeBtn.onclick=theme;const profileTheme=$('#profileTheme');if(profileTheme)profileTheme.onclick=theme;const profileLang=$('#profileLang');if(profileLang)profileLang.onclick=toggleLang;if(localStorage.getItem('hf_dark')==='1')document.body.classList.add('dark');
