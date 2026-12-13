@@ -44,3 +44,150 @@ input,textarea,select{border:1px solid #efdce4!important;border-radius:14px!impo
 .drawer-profile{display:flex;align-items:center;gap:11px;margin:17px 2px 5px;padding:13px;border:1px solid #f1d9e3;border-radius:18px;background:linear-gradient(110deg,#ffeaf1,#f7eff8);color:#62304c}
 .drawer-avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#fff7fa;color:#d34e83;font-size:22px;border:1px solid #f2d1de}
 .drawer-profile b,.drawer-profile small{display:block}.drawer-profile b{font:800 11px 'Nunito Sans'}.drawer-profile small{font:10px 'Nunito Sans';color:#9a7b8d;margin-top:3px}.drawer-profile>span{margin-left:auto;color:#bd7894;font-size:20px}
+
+/* HERFLOW — reference-led blush botanical interface */
+:root{--hf-ink:#4c1735;--hf-plum:#5b1d42;--hf-rose:#d94d87;--hf-pink:#f7bfd2;--hf-soft:#fff0f4;--hf-line:#f1d8e1;--hf-muted:#866879}
+html,body{background:#fff0f3!important;color:var(--hf-ink)}
+body{font-family:'Nunito Sans',sans-serif}
+.app-shell{max-width:390px!important;min-height:100dvh;background:linear-gradient(180deg,#fff5f7 0%,#fff0f3 100%)!important;padding-bottom:102px!important;border:1px solid #eacbd6;box-shadow:0 12px 45px rgba(111,47,75,.12);position:relative}
+.topbar{height:76px!important;display:grid!important;grid-template-columns:38px 1fr 76px;gap:8px;padding:0 16px!important;background:rgba(255,246,248,.97)!important;border-bottom:1px solid #f3dfe6!important}
+.menu-toggle{width:36px;height:36px;border:0;background:transparent;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:8px;cursor:pointer}
+.menu-toggle span{width:19px;height:2px;background:#6b2a4c;border-radius:3px}
+.brand{justify-self:center;gap:7px!important;letter-spacing:1.2px!important;font-size:15px!important;color:#6a2449!important}
+.brand-mark{width:29px;height:29px;border:0!important;background:transparent!important;color:#c34b79!important;font-size:24px!important}
+.brand-word{font:800 15px 'Nunito Sans';display:flex;flex-direction:column;line-height:1.1;letter-spacing:1px}
+.brand-word small{font:500 7px 'Nunito Sans';letter-spacing:0;color:#8e6b7d;margin-top:3px}
+.top-actions{justify-self:end;gap:8px!important}
+.top-actions .icon-btn,.avatar{width:34px;height:34px;border-radius:50%;background:transparent;border:0;box-shadow:none;color:#702647;font-size:17px}
+.avatar{background:linear-gradient(145deg,#e9b3c5,#c77c9b);color:#fff;font-weight:800;font-size:12px}
+main{padding:0 15px 28px!important}
+.page.active{animation:softEnter .28s ease}
+@keyframes softEnter{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}
+h1,h2,h3{font-family:'Nunito Sans',sans-serif!important;color:#4e1837!important;font-weight:800!important;letter-spacing:-.45px}
+h1{font-size:26px!important;line-height:1.16!important;margin:0 0 7px!important}
+h2{font-size:18px!important;line-height:1.25!important;margin:0!important}
+p{line-height:1.55}
+.eyebrow{font:800 8px 'Nunito Sans'!important;letter-spacing:1.2px!important;color:#b54d78!important;margin:0 0 7px!important}
+.muted{font-size:11px!important;color:#8e7180!important}
+.home-hero{height:238px;position:relative;margin:0 -15px 0;padding:30px 19px 0;overflow:hidden;background:linear-gradient(135deg,#ffe9ef 0%,#fbe2e9 58%,#f7dce6 100%)}
+.welcome-copy{position:relative;z-index:2;max-width:220px}
+.welcome-copy h1{font-size:23px!important;margin:7px 0 7px!important}
+.hello-heart{color:#d94d87}
+.hero-garden{position:absolute;right:-5px;bottom:0;width:235px;height:195px;z-index:1}
+.hero-garden svg{width:100%;height:100%;display:block}
+.floral-sprig{position:absolute;color:#a9b69b;font-size:43px;opacity:.62}
+.sprig-left{left:3px;bottom:14px;transform:rotate(-25deg)}
+.sprig-right{right:5px;bottom:23px;color:#d28ba5;transform:rotate(15deg)}
+.cycle-summary-card{position:relative;z-index:3;margin:-33px 0 21px;background:#fff9fa;border:1px solid #f2dce4;border-radius:25px;padding:17px 17px 16px;box-shadow:0 8px 22px rgba(126,63,91,.1)}
+.cycle-summary-top{display:flex;align-items:center;gap:9px;font-size:13px;color:#632345}
+.tiny-icon{width:25px;height:25px;border-radius:9px;background:#ffe4ed;display:grid;place-items:center;font-size:13px}
+.cycle-status{margin-left:auto;color:#d34d84}
+.cycle-summary-content{display:flex;align-items:center;justify-content:space-between;padding:12px 0 0}
+.period-in{font-size:12px;margin:0 0 2px;color:#5b2542}
+.cycle-summary-content strong{display:block;font:800 25px 'Nunito Sans';color:#d84e86;line-height:1.2}
+.cycle-summary-content p:not(.period-in){font-size:10px;color:#886a7a;margin:5px 0 2px}
+.cycle-summary-content small{font-size:9px;color:#a18693}
+.soft-btn{margin-top:11px;border:0;border-radius:30px;background:#f9c9d9;color:#662344;padding:9px 14px;font:800 10px 'Nunito Sans'}
+.soft-btn span{margin-left:7px}
+.cycle-ring-wrap{width:111px;text-align:center;color:#a17c8d;font-size:8px;letter-spacing:.7px}
+.cycle-ring{width:91px;height:91px;margin:0 auto 5px;border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(#d94d87 0 12%,#f4a9c1 12% 24%,#f8c8d7 24% 38%,#fff0f4 38% 43%,#d94d87 43% 56%,#fff0f4 56% 100%);mask:radial-gradient(farthest-side,transparent 67%,#000 69%);-webkit-mask:radial-gradient(farthest-side,transparent 67%,#000 69%)}
+.cycle-drop{position:absolute;inset:0;display:grid;place-items:center;font-size:25px;mask:none;-webkit-mask:none}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:20px 2px 12px!important}
+.section-head h2{font-size:17px!important}
+.section-head .eyebrow{margin:0!important}
+.compact-head{margin-top:20px!important}
+.text-btn{font-size:10px!important;color:#a33f6b!important}
+.quick-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.quick-card{min-width:0;min-height:84px;border:1px solid #f1dfe5;border-radius:18px;background:#fffafb;box-shadow:0 4px 12px rgba(126,63,91,.07);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:#54203e}
+.quick-card b{font:800 9px 'Nunito Sans'}
+.quick-icon{width:35px;height:35px;border-radius:13px;display:grid;place-items:center;font-size:21px}
+.drop-icon{background:#ffe2eb;color:#d64f84}.mood-icon{background:#fff0cf;color:#e4a23d}.symptom-icon{background:#fff0d9;color:#e3a23d}.leaf-icon{background:#e8f0e4;color:#779a70}
+.explore-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.explore-card{min-height:127px;border:1px solid #f0dce4;border-radius:18px;padding:13px;text-align:left;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:4px;position:relative;overflow:hidden;color:#54203e;box-shadow:0 4px 12px rgba(126,63,91,.06)}
+.explore-card:before{content:"";position:absolute;width:90px;height:90px;right:-24px;top:-25px;border-radius:50%;background:#ffffff66}
+.explore-card b{font:800 12px 'Nunito Sans';position:relative}
+.explore-card small{font:10px/1.35 'Nunito Sans';color:#806879;position:relative;max-width:135px}
+.explore-art{position:absolute;right:14px;top:10px;font-size:30px;color:#a35c7d}
+.pc-card{background:#fbe7ee}.fertility-card{background:#f3f0e8}.pregnancy-card{background:#fff0f2}.ai-card{background:#f1e7f5}
+.pc-card .explore-art{color:#b75d83}.fertility-card .explore-art{color:#79916e}.pregnancy-card .explore-art{color:#cf819d}.ai-card .explore-art{color:#a77aaf}
+.wellness-stack{display:flex;flex-direction:column;gap:10px}
+.wellness-feature{display:grid;grid-template-columns:91px 1fr 18px;align-items:center;gap:12px;min-height:112px;padding:10px;border:1px solid #f0dce4;border-radius:21px;background:#fff9fa;box-shadow:0 5px 14px rgba(126,63,91,.07);text-align:left;color:#57213f}
+.wellness-feature>span:nth-child(2){display:flex;flex-direction:column;gap:7px}
+.wellness-feature b{font:800 13px 'Nunito Sans'}
+.wellness-feature small{font:10px/1.55 'Nunito Sans';color:#886b7b}
+.wellness-feature i{font:normal 25px 'Nunito Sans';color:#8f3e66}
+.wellness-illustration{height:90px;border-radius:15px;display:grid;place-items:center;font-size:38px;color:#a34e75;background:linear-gradient(145deg,#f7dce5,#fff0f3)}
+.girl-fertility{background:linear-gradient(145deg,#e9eee1,#f8f4e9)}
+.girl-pregnancy{background:linear-gradient(145deg,#f7dce5,#fff0f3)}
+.girl-care{background:linear-gradient(145deg,#eee4f1,#fff2f6)}
+.girl-mind{background:linear-gradient(145deg,#f4e4e8,#f9f0f4)}
+.wellness-footer-note{text-align:center;color:#a16f88;font:italic 13px 'Playfair Display';padding:22px 5px}
+.page-heading{margin:22px 2px 18px!important}
+.page-heading h1{font-size:27px!important}
+.panel{border:1px solid #f0dce4!important;border-radius:22px!important;background:#fffafb!important;box-shadow:0 6px 18px rgba(126,63,91,.065)!important;padding:17px!important}
+.calendar-head{margin:8px 0 17px!important}
+.calendar-head b{font:800 17px 'Nunito Sans';color:#54203e}
+.calendar-head .icon-btn{border:0;background:transparent;font-size:25px}
+.calendar{gap:4px!important}
+.calendar>span{font-size:10px!important;color:#8c7581!important;padding:9px 0!important}
+.calendar button{height:39px!important;border-radius:50%!important;font-size:12px!important}
+.calendar button.period-day{background:#f6bdd0!important;color:#6b2145!important}
+.calendar button.today{outline:2px solid #9c5b9c!important}
+.legend{justify-content:center;gap:13px!important;flex-wrap:wrap;font-size:9px!important}
+.fertile-dot{background:#d9b6df}.ovulation-dot{border:1.5px solid #9c6aab}
+.insights-panel .panel-title{margin:0 0 15px!important}
+.insight-icon{color:#c44f7f;font-size:22px}
+.insight-stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.insight-stats>div{display:flex;flex-direction:column;align-items:center;gap:4px;padding:5px;border-right:1px solid #f2e0e6}
+.insight-stats>div:last-child{border:0}
+.insight-stats span{font-size:20px;color:#a34d75}
+.insight-stats b{font:800 13px 'Nunito Sans';color:#5b2342}
+.insight-stats small{font-size:9px;color:#8e7482}
+.form-panel label{color:#5b2342!important}
+.mood-options button{background:#fff6f8!important;border-radius:15px!important}
+.mood-options .mood-symbol{font-size:17px!important;color:#b94f7d}
+.bottom-nav{width:min(390px,100%)!important;height:78px!important;padding:8px 5px calc(8px + env(safe-area-inset-bottom))!important;background:rgba(255,249,250,.97)!important;border-top:1px solid #f0dce4!important;box-shadow:0 -5px 20px rgba(126,63,91,.06)!important}
+.nav-item{color:#8b7883!important;gap:3px!important}
+.nav-item span{font-size:19px!important;width:31px!important;height:29px!important;border-radius:12px!important}
+.nav-item small{font-size:9px!important}
+.nav-item.active{color:#b43f75!important}
+.nav-item.active span{background:#fbe1eb!important}
+.site-footer{background:#f9e6ec!important;border-top:1px solid #efd4de!important;text-align:center;padding:25px 20px 112px!important;color:#6c3451!important}
+.site-footer .footer-flower{font-size:24px;color:#c45b85}
+.site-footer>b{font:800 20px 'Nunito Sans';letter-spacing:1px}
+.site-footer>b span{color:#d64f87}
+.site-footer p{font:12px 'Playfair Display';color:#856779;margin:5px 0 14px}
+.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:13px;margin:12px 0}
+.footer-links button{border:0;background:transparent;color:#8c5670;font:700 9px 'Nunito Sans'}
+.site-footer>small{font:9px 'Nunito Sans';color:#987f8c}
+.ai-heading span{color:#d84e86}
+.ai-orbit{height:145px;position:relative;display:grid;place-items:center;background:radial-gradient(circle,#f8d7e3 0%,#fceaf0 48%,transparent 70%);margin:-3px 0 10px}
+.ai-bot{width:83px;height:66px;border-radius:27px;background:linear-gradient(145deg,#fff,#f3dce8);border:1px solid #e9bfd0;box-shadow:0 8px 22px #c17a9b55;display:grid;place-items:center;color:#8b4c70;font:800 18px 'Nunito Sans';position:relative}
+.ai-bot:before{content:"";position:absolute;width:2px;height:14px;top:-14px;background:#b9829c}
+.ai-bot:after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;top:-18px;background:#d85c91}
+.ai-orbit>span,.ai-orbit>i{position:absolute;color:#b47d9a;font-size:28px}
+.ai-orbit>span{left:18%;bottom:25px}.ai-orbit>i{right:17%;top:20px}
+.chat-panel{padding:16px!important}
+.chat-intro{padding:4px 0 13px!important}
+.chat-intro b{font-size:14px!important;color:#632345}
+.chat-intro small{font-size:10px!important;line-height:1.6!important}
+.ai-prompt-label{font-size:10px;color:#866879;margin:4px 0 9px}
+.suggestions{display:flex;flex-direction:column;gap:7px!important}
+.suggestion{width:100%;display:flex;justify-content:space-between;align-items:center;border-radius:15px!important;padding:12px 13px!important;background:#fff3f6!important;border:1px solid #f0dce4!important;color:#57213f!important;font:800 10px 'Nunito Sans'!important;text-align:left}
+.suggestion:after{content:"›";font-size:18px;color:#b44b78}
+.chat-input{align-items:center;border:1px solid #eed8e1!important;border-radius:30px;padding:6px 7px 6px 13px!important;margin-top:15px;background:#fff}
+.chat-input>span{color:#c05c85}
+.chat-input input{border:0!important;background:transparent!important;box-shadow:none!important;padding:9px!important}
+.chat-input button{width:36px!important;height:36px;border-radius:50%!important;background:#d94d87!important}
+.drawer-profile{display:flex;align-items:center;gap:11px;margin:17px 3px 4px;padding:12px;border-radius:17px;background:#f9e9ef;color:#5c2542}
+.drawer-avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#e6b3c7;color:#fff;font-weight:800}
+.drawer-profile div:nth-child(2){display:flex;flex-direction:column;gap:3px;flex:1}
+.drawer-profile b{font:800 12px 'Nunito Sans'}.drawer-profile small{font:9px 'Nunito Sans';color:#8d6c7c}
+.side-drawer{background:#fff8fa!important;border-radius:0 25px 25px 0!important}
+.drawer-links button{font-size:12px!important;color:#4f1f3a!important}
+.drawer-links button span{background:#f9e5ed!important;color:#a64070!important}
+.drawer-links button:hover{background:#f8e7ee!important}
+.drawer-label{color:#b84b79!important}
+.drawer-foot{background:#f8e8ee!important;color:#986a80!important}
+@media(min-width:600px){.app-shell{max-width:390px!important}.bottom-nav{width:390px!important}}
+@media(max-width:360px){.home-hero{height:220px}.hero-garden{width:210px;right:-16px}.cycle-ring-wrap{width:92px}.cycle-ring{width:78px;height:78px}.quick-card{min-height:78px}.wellness-feature{grid-template-columns:78px 1fr 15px}.wellness-illustration{height:82px}}
