@@ -7,7 +7,7 @@ const t=k=>(copy[lang]&&copy[lang][k])||copy.en[k]||k;
 function date(s){return new Date(s+'T12:00:00').toLocaleDateString(lang==='hi'?'hi-IN':'en-IN',{day:'numeric',month:'short',year:'numeric'})}
 function go(tab){$$('.page').forEach(p=>p.classList.toggle('active',p.id===tab+'Page'));$$('.nav-item').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));window.scrollTo({top:0,behavior:'smooth'})}
 $$('[data-tab]').forEach(b=>b.onclick=()=>go(b.dataset.tab));$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
-function langUI(){document.documentElement.lang=lang;$$('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));$('#langBtn').textContent=lang==='en'?'हिंदी':'English';$('#welcomeTitle').textContent=t('welcome');$('#welcomeSub').textContent=t('sub');$('#heroLog').textContent=t('log')}
+function langUI(){document.documentElement.lang=lang;$('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));$('#langBtn').textContent=lang==='en'?'हिंदी':'English'}
 $('#langBtn').onclick=()=>{lang=lang==='en'?'hi':'en';db.set('lang',lang);langUI()};
 function theme(){document.body.classList.toggle('dark');localStorage.setItem('hf_dark',document.body.classList.contains('dark')?'1':'0')}
 $('#themeBtn').onclick=theme;$('#profileTheme').onclick=theme;$('#profileLang').onclick=()=>$('#langBtn').click();if(localStorage.getItem('hf_dark')==='1')document.body.classList.add('dark');
