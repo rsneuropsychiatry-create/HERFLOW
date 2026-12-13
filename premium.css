@@ -191,3 +191,10 @@ p{line-height:1.55}
 .drawer-foot{background:#f8e8ee!important;color:#986a80!important}
 @media(min-width:600px){.app-shell{max-width:390px!important}.bottom-nav{width:390px!important}}
 @media(max-width:360px){.home-hero{height:220px}.hero-garden{width:210px;right:-16px}.cycle-ring-wrap{width:92px}.cycle-ring{width:78px;height:78px}.quick-card{min-height:78px}.wellness-feature{grid-template-columns:78px 1fr 15px}.wellness-illustration{height:82px}}
+
+/* Calendar phase markers and cycle ring center */
+.calendar button.fertile-day{background:#ead8ef!important;color:#68416f!important}
+.calendar button.ovulation-day{background:#9c6aa5!important;color:#fff!important;box-shadow:0 0 0 3px #ead8ef}
+.cycle-ring{mask:none!important;-webkit-mask:none!important;overflow:hidden}
+.cycle-ring:after{content:"";position:absolute;inset:19px;border-radius:50%;background:#fff9fa;z-index:1}
+.cycle-drop{z-index:2;mask:none!important;-webkit-mask:none!important;font-size:23px}
