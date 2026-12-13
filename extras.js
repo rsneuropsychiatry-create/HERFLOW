@@ -32,6 +32,6 @@ async function share(txt){if(navigator.share){try{await navigator.share({title:'
 $('#downloadReport')?.addEventListener('click',()=>{download('herflow-health-summary.txt',report());$('#reportFeedback').textContent='Your report is ready on this device.'});$('#shareReport')?.addEventListener('click',async()=>{$('#reportFeedback').textContent=await share(report())?'Share sheet opened or summary copied.':'Sharing unavailable.'});
 $('#partnerShare')?.addEventListener('click',async()=>{if(!$('#partnerConsent').checked){$('#partnerFeedback').textContent='Please confirm consent before sharing.';return}let s='HERFLOW — summary I chose to share\nPeriod logs: '+periods().length+'\nCheck-ins: '+entries().length+'\nOnly these counts are included.';$('#partnerFeedback').textContent=await share(s)?'Your share sheet is ready. You choose who receives it.':'Sharing unavailable.'});
 $('#backupData')?.addEventListener('click',()=>download('herflow-private-backup.json',JSON.stringify({periods:periods(),checkins:entries(),pcosNotes:read('pcosNotes',[]),reminders:read('reminders',[])},null,2),'application/json'));
-$('#profileLang')?.addEventListener('click',()=>$('#langBtn')?.click());$('#profileTheme')?.addEventListener('click',()=>$('#themeBtn')?.click());
+
 pcos();fertility();reminders();
 })();
